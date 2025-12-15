@@ -1,0 +1,11 @@
+[
+  {
+    "Id": "b1a1e1e0-0000-0000-0000-000000000001",
+    "Titulo": "Ejemplo de tarea",
+    "Descripcion": "Esta es una tarea de ejemplo.",
+    "Prioridad": 1,
+    "Estado": 0,
+    "FechaCreacion": "2024-06-01T12:00:00Z",
+    "FechaLimite": "2024-06-10T12:00:00Z"
+  }
+]

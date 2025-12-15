@@ -1,0 +1,36 @@
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.csproj.AssemblyReference.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.AssemblyInfoInputs.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.AssemblyInfo.cs
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.csproj.CoreCompileInputs.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\tasks.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.staticwebassets.endpoints.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.exe
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.deps.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.runtimeconfig.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Administrador de.pdb
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\scopedcss\bundle\Administrador de.styles.css
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administ.5948F612.Up2Date
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\refint\Administrador de.dll
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.pdb
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\Administrador de.genruntimeconfig.cache
+C:\Users\Acer\OneDrive\Escritorio\Administrador de\Administrador de\obj\Debug\net8.0\ref\Administrador de.dll
